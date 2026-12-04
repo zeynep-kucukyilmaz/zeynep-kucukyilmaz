@@ -42,7 +42,7 @@
 
 ### 📫 Let's Connect
 
-- 📧 Email: [kckylmzzeynep@gmail.com](mailto:kckylmzzeynep@gmail.com)
+- 📧 Email: [zeynokckylmz@gmail.com](mailto:zeynokckylmz@gmail.com)
 - 💼 [LinkedIn](https://www.linkedin.com/in/zeynep-kücükyılmaz-b3a0832b5)
 
 ---
