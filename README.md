@@ -57,8 +57,8 @@
 
 <p align="center">
 
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=zeynep-kucukyilmaz&show_icons=true&theme=radical" alt="Zeynep's GitHub stats" />
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=zeynep-kucukyilmaz&layout=compact&theme=radical" alt="Top Languages" />
+  <img src="profile-summary-card-output/radical/3-stats.svg" alt="Zeynep's GitHub stats" />
+  <img src="profile-summary-card-output/radical/2-most-commit-language.svg" alt="Most Commit Language" />
 </p>
 
 ---
